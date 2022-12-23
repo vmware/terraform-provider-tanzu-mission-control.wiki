@@ -15,13 +15,15 @@
 * Generate the models and clients with the help of the swagger-gen tool. Use the [public-swagger.yaml](https://gitlab.eng.vmware.com/olympus/api/-/blob/main/public-swagger.yaml) and run the commands: `swagger generate client -f public-swagger.yaml` and `swagger generate model -f public-swagger.yaml`.
 * Once the generated models are there, filter out the excess code and only incorporate the structs and marshaling and unmarshalling functions.
   For Reference - 
+  
+    
+   ![unnamed](https://user-images.githubusercontent.com/32017029/209340626-69cae79b-acad-4129-b752-a8f1f3409416.png)
 
-   ![Models](https://lh3.googleusercontent.com/keep-bbsk/AP6BvTSVlxOZtGZduO7VNSfH5U53_cail8M4uFWV_tTFE1S5kjv0Uajn1guphhpdJNJLu-wvqRpuXMta4rACUoK3LO8iBClJ62MHU_TxrVq_8VI8HXYK=s1600)
 
-    Here, the required code in the recipe models is the struct- 
+  Here, the required code in the recipe models is the struct-
 
-       type VmwareTanzuManageV1alpha1CommonPolicySpecTypeRecipeName struct{} 
-    and the marshal and unmarshal Binary functions- 
+        type VmwareTanzuManageV1alpha1CommonPolicySpecTypeRecipeName struct{} 
+  and the marshal and unmarshal Binary functions- 
 
        func (m *VmwareTanzuManageV1alpha1CommonPolicySpecTypeVersionRecipeName) MarshalBinary() ([]byte, error){},
        func (m *VmwareTanzuManageV1alpha1CommonPolicySpecTypeVersionRecipeName) UnmarshalBinary(b []byte) error{}
